@@ -68,6 +68,20 @@ input {
     font-family: Inter, sans-serif;
     text-align: center;
 }
+#length {
+    width: 100px;
+    height: 39px;
+    border-radius: 6px;
+    background: #273549;
+    border: none;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #55F991;
+    font-family: Inter, sans-serif;
+    text-align: center;
+    margin-left: 10px;
+}
 
 #generate {
     font-size: 16px;
